@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Social Media Grid</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      /* background: #f5f5f5; */
+      padding: 30px 20px;
+    }
+
+    .title {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .title h1 {
+      font-size: 28px;
+      color: #222;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 columns */
+      gap: 20px;
+    }
+
+    .card {
+      /* background: white; */
+      padding: 25px 20px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      transition: 0.3s;
+    }
+
+    /* .card:hover {
+      transform: translateY(-5px);
+    } */
+
+    .icon {
+      width: 60px;
+      height: 60px;
+      background: #222;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 15px;
+    }
+
+    .icon i {
+      font-size: 24px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 12px;
+      color: #111;
+    }
+
+    .card p {
+      font-size: 14px;
+      line-height: 1.7;
+      color: #555;
+      text-align: justify;
+    }
+
+    /* Tablet */
+    @media (max-width: 992px) {
+      .container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+
+      .title h1 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="title">
+    <h1>ទាក់ទងនឹងប្រព័ន្ធបណ្តាញសង្គមល្បីៗ</h1>
+  </div>
+
+  <div class="container">
+
+    <div class="card">
+      <div class="icon"><i class="fab fa-facebook-f"></i></div>
+      <h3>១. បណ្តាញសង្គមហ្វេសប៊ុក (Facebook)</h3>
+      <p>Facebook គឺជាបណ្តាញសង្គមដ៏ធំជាងគេបំផុត ដែលអនុញ្ញាតឱ្យយើងតភ្ជាប់ទំនាក់ទំនងជាមួយមិត្តភក្តិ គ្រួសារ និងពិភពលោក។ វាជាទីកន្លែងសម្រាប់ចែករំលែករូបភាព វីដេអូ អត្ថបទវែងៗ និងការបង្កើតក្រុម (Groups) ឬទំព័រ (Pages) សម្រាប់អាជីវកម្ម និងសកម្មភាពគ្រប់បែប។</p>
+    </div>
+
+    <div class="card">
+      <div class="icon"><i class="fab fa-instagram"></i></div>
+      <h3>២. បណ្តាញសង្គម Instagram</h3>
+      <p>Instagram ផ្ដោតសំខាន់លើសោភ័ណភាព និងការមើលឃើញ (Visual)។ វាជាបណ្តាញសង្គមដ៏ពេញនិយមសម្រាប់យុវវ័យក្នុងការចែករំលែករូបភាពស្អាតៗ វីដេអូខ្លីៗ (Reels) និងការប្រើប្រាស់ Story ដើម្បីបង្ហាញពីសកម្មភាពប្រចាំថ្ងៃក្នុងរយៈពេលខ្លី ២៤ ម៉ោង។</p>
+    </div>
+
+    <div class="card">
+      <div class="icon"><i class="fab fa-twitter"></i></div>
+      <h3>៣. បណ្តាញសង្គម Twitter / X</h3>
+      <p>Twitter ឬបច្ចុប្បន្នហៅថា X គឺជាវេទិកាសម្រាប់ការចែករំលែកព័ត៌មានរហ័ស និងការបញ្ចេញមតិខ្លីៗ។ វាត្រូវបានគេប្រើប្រាស់ច្រើនសម្រាប់ការតាមដានព្រឹត្តិការណ៍ពិភពលោក ការពិភាក្សារឿងនយោបាយ និងព័ត៌មានទាន់ហេតុការណ៍តាមរយៈពាក្យពេចន៍ខ្លីៗ និងខ្លឹមសារ។</p>
+    </div>
+
+    <div class="card">
+      <div class="icon"><i class="fab fa-youtube"></i></div>
+      <h3>៤. បណ្តាញសង្គម YouTube</h3>
+      <p>YouTube គឺជាបណ្ណាល័យវីដេអូធំជាងគេបំផុតក្នុងលោក។ វាជាទីកន្លែងសម្រាប់ស្វែងរកចំណេះដឹង ការកម្សាន្ត តន្ត្រី និងការផ្សាយបន្តផ្ទាល់។ មិនត្រឹមតែជាកន្លែងមើលវីដេអូប៉ុណ្ណោះទេ វាក៏ជាប្រភពចំណូលដ៏ធំសម្រាប់អ្នកបង្កើតមាតិកា (Content Creators) ផងដែរ។</p>
+    </div>
+
+    <div class="card">
+      <div class="icon"><i class="fab fa-tiktok"></i></div>
+      <h3>៥. បណ្តាញសង្គម TikTok</h3>
+      <p>TikTok គឺជាកម្មវិធីវីដេអូខ្លីៗដែលមានភាពច្នៃប្រឌិត និងមានឥទ្ធិពលខ្លាំងបំផុតក្នុងពេលបច្ចុប្បន្ន។ តាមរយៈតន្ត្រី និង Effect ប្លែកៗ វារុញឱ្យអ្នកប្រើប្រាស់ងាយស្រួលក្នុងការបង្កើតវីដេអូកំប្លែងៗ ឬចំណេះដឹងខ្លីៗ ដែលងាយនឹងល្បីខ្លាំង (Viral) ក្នុងរយៈពេលឆាប់រហ័ស។</p>
+    </div>
+
+    <div class="card">
+      <div class="icon"><i class="fab fa-telegram"></i></div>
+      <h3>៦. បណ្តាញសង្គម Telegram</h3>
+      <p>Telegram គឺជាកម្មវិធីផ្ញើសារ (Messaging App) ដែលលេចធ្លោលើផ្នែកសុវត្ថិភាព និងល្បឿន។ វាត្រូវបានគេនិយមប្រើប្រាស់សម្រាប់ការងារ ការសិក្សា និងការបង្កើត Channel ដើម្បីចែកចាយព័ត៌មានទៅកាន់មនុស្សច្រើននាក់ក្នុងពេលតែមួយ ដោយសារវាអាចផ្ញើឯកសារបានក្នុងទំហំធំៗ។</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
